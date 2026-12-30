@@ -1,0 +1,563 @@
+{
+ "_note": "Foods the app may suggest. The AI can only pick from foods that Python has already filtered for the customer's diet, allergies and conditions, so a food that is unsafe for them can never appear. 'diet' = strictest diet that includes the food (vegan foods suit everyone). Edit freely; nutrients use the keys in vocabulary.json.",
+ "foods": [
+  {
+   "id": "milk",
+   "name": "Milk",
+   "diet": "vegetarian",
+   "allergens": [
+    "dairy"
+   ],
+   "nutrients": [
+    "calcium",
+    "vitamin_b12",
+    "protein",
+    "vitamin_b2",
+    "iodine",
+    "potassium"
+   ],
+   "avoid_conditions": []
+  },
+  {
+   "id": "curd",
+   "name": "Curd (dahi) or buttermilk",
+   "diet": "vegetarian",
+   "allergens": [
+    "dairy"
+   ],
+   "nutrients": [
+    "calcium",
+    "vitamin_b12",
+    "protein",
+    "probiotics",
+    "vitamin_b2"
+   ],
+   "avoid_conditions": []
+  },
+  {
+   "id": "paneer",
+   "name": "Paneer",
+   "diet": "vegetarian",
+   "allergens": [
+    "dairy"
+   ],
+   "nutrients": [
+    "calcium",
+    "protein"
+   ],
+   "avoid_conditions": []
+  },
+  {
+   "id": "egg",
+   "name": "Egg",
+   "diet": "eggetarian",
+   "allergens": [],
+   "nutrients": [
+    "protein",
+    "vitamin_b12",
+    "vitamin_d",
+    "choline",
+    "vitamin_b2",
+    "vitamin_a",
+    "vitamin_b5",
+    "vitamin_b7",
+    "iodine",
+    "selenium"
+   ],
+   "avoid_conditions": []
+  },
+  {
+   "id": "oily_fish",
+   "name": "Oily fish (sardine, mackerel, salmon)",
+   "diet": "non_vegetarian",
+   "allergens": [
+    "fish"
+   ],
+   "nutrients": [
+    "omega_3",
+    "vitamin_d",
+    "vitamin_b12",
+    "protein",
+    "iodine",
+    "selenium"
+   ],
+   "avoid_conditions": []
+  },
+  {
+   "id": "chicken",
+   "name": "Chicken",
+   "diet": "non_vegetarian",
+   "allergens": [],
+   "nutrients": [
+    "protein",
+    "vitamin_b3",
+    "vitamin_b6",
+    "zinc",
+    "selenium",
+    "vitamin_b12"
+   ],
+   "avoid_conditions": []
+  },
+  {
+   "id": "mutton",
+   "name": "Mutton or lean red meat",
+   "diet": "non_vegetarian",
+   "allergens": [],
+   "nutrients": [
+    "iron",
+    "zinc",
+    "vitamin_b12",
+    "protein"
+   ],
+   "avoid_conditions": []
+  },
+  {
+   "id": "prawns",
+   "name": "Prawns or other shellfish",
+   "diet": "non_vegetarian",
+   "allergens": [
+    "shellfish"
+   ],
+   "nutrients": [
+    "iodine",
+    "zinc",
+    "selenium",
+    "protein"
+   ],
+   "avoid_conditions": []
+  },
+  {
+   "id": "dals",
+   "name": "Dals (moong, masoor, toor)",
+   "diet": "vegan",
+   "allergens": [],
+   "nutrients": [
+    "protein",
+    "iron",
+    "folate",
+    "magnesium",
+    "zinc",
+    "potassium",
+    "vitamin_b1"
+   ],
+   "avoid_conditions": []
+  },
+  {
+   "id": "chickpeas",
+   "name": "Chickpeas (chana)",
+   "diet": "vegan",
+   "allergens": [],
+   "nutrients": [
+    "protein",
+    "iron",
+    "folate",
+    "magnesium",
+    "zinc",
+    "potassium",
+    "vitamin_b6",
+    "fibre",
+    "inositol"
+   ],
+   "avoid_conditions": [
+    "kidney"
+   ]
+  },
+  {
+   "id": "rajma",
+   "name": "Kidney beans (rajma)",
+   "diet": "vegan",
+   "allergens": [],
+   "nutrients": [
+    "protein",
+    "iron",
+    "folate",
+    "magnesium",
+    "potassium",
+    "fibre"
+   ],
+   "avoid_conditions": [
+    "kidney"
+   ]
+  },
+  {
+   "id": "soy",
+   "name": "Tofu or soya chunks",
+   "diet": "vegan",
+   "allergens": [
+    "soy"
+   ],
+   "nutrients": [
+    "protein",
+    "calcium",
+    "iron",
+    "magnesium",
+    "choline"
+   ],
+   "avoid_conditions": []
+  },
+  {
+   "id": "leafy_greens",
+   "name": "Leafy greens (palak, methi, amaranth)",
+   "diet": "vegan",
+   "allergens": [],
+   "nutrients": [
+    "iron",
+    "folate",
+    "calcium",
+    "magnesium",
+    "vitamin_k",
+    "vitamin_a",
+    "vitamin_c",
+    "vitamin_e",
+    "potassium"
+   ],
+   "avoid_conditions": [
+    "kidney"
+   ]
+  },
+  {
+   "id": "ragi",
+   "name": "Ragi (finger millet)",
+   "diet": "vegan",
+   "allergens": [],
+   "nutrients": [
+    "calcium",
+    "iron",
+    "fibre",
+    "protein"
+   ],
+   "avoid_conditions": []
+  },
+  {
+   "id": "millets",
+   "name": "Bajra or jowar",
+   "diet": "vegan",
+   "allergens": [],
+   "nutrients": [
+    "iron",
+    "magnesium",
+    "fibre",
+    "zinc",
+    "vitamin_b1"
+   ],
+   "avoid_conditions": []
+  },
+  {
+   "id": "sesame",
+   "name": "Sesame seeds (til)",
+   "diet": "vegan",
+   "allergens": [],
+   "nutrients": [
+    "calcium",
+    "zinc",
+    "magnesium",
+    "iron"
+   ],
+   "avoid_conditions": []
+  },
+  {
+   "id": "almonds",
+   "name": "Almonds",
+   "diet": "vegan",
+   "allergens": [
+    "nuts"
+   ],
+   "nutrients": [
+    "magnesium",
+    "vitamin_e",
+    "calcium",
+    "protein",
+    "zinc"
+   ],
+   "avoid_conditions": []
+  },
+  {
+   "id": "cashews",
+   "name": "Cashews",
+   "diet": "vegan",
+   "allergens": [
+    "nuts"
+   ],
+   "nutrients": [
+    "zinc",
+    "magnesium",
+    "iron",
+    "protein"
+   ],
+   "avoid_conditions": []
+  },
+  {
+   "id": "walnuts",
+   "name": "Walnuts",
+   "diet": "vegan",
+   "allergens": [
+    "nuts"
+   ],
+   "nutrients": [
+    "omega_3",
+    "magnesium"
+   ],
+   "avoid_conditions": []
+  },
+  {
+   "id": "peanuts",
+   "name": "Peanuts",
+   "diet": "vegan",
+   "allergens": [
+    "nuts"
+   ],
+   "nutrients": [
+    "protein",
+    "vitamin_b3",
+    "vitamin_b7",
+    "vitamin_e",
+    "magnesium"
+   ],
+   "avoid_conditions": []
+  },
+  {
+   "id": "pumpkin_seeds",
+   "name": "Pumpkin seeds",
+   "diet": "vegan",
+   "allergens": [],
+   "nutrients": [
+    "magnesium",
+    "zinc",
+    "iron"
+   ],
+   "avoid_conditions": []
+  },
+  {
+   "id": "sunflower_seeds",
+   "name": "Sunflower seeds",
+   "diet": "vegan",
+   "allergens": [],
+   "nutrients": [
+    "vitamin_e",
+    "selenium",
+    "magnesium"
+   ],
+   "avoid_conditions": []
+  },
+  {
+   "id": "flax_chia",
+   "name": "Flaxseed or chia seeds",
+   "diet": "vegan",
+   "allergens": [],
+   "nutrients": [
+    "omega_3",
+    "fibre",
+    "calcium",
+    "magnesium"
+   ],
+   "avoid_conditions": []
+  },
+  {
+   "id": "amla",
+   "name": "Amla (Indian gooseberry)",
+   "diet": "vegan",
+   "allergens": [],
+   "nutrients": [
+    "vitamin_c"
+   ],
+   "avoid_conditions": []
+  },
+  {
+   "id": "guava",
+   "name": "Guava",
+   "diet": "vegan",
+   "allergens": [],
+   "nutrients": [
+    "vitamin_c",
+    "fibre"
+   ],
+   "avoid_conditions": []
+  },
+  {
+   "id": "citrus",
+   "name": "Orange, lemon or other citrus",
+   "diet": "vegan",
+   "allergens": [],
+   "nutrients": [
+    "vitamin_c",
+    "folate",
+    "inositol"
+   ],
+   "avoid_conditions": []
+  },
+  {
+   "id": "capsicum",
+   "name": "Capsicum or tomato",
+   "diet": "vegan",
+   "allergens": [],
+   "nutrients": [
+    "vitamin_c"
+   ],
+   "avoid_conditions": []
+  },
+  {
+   "id": "carrot",
+   "name": "Carrot",
+   "diet": "vegan",
+   "allergens": [],
+   "nutrients": [
+    "vitamin_a",
+    "fibre"
+   ],
+   "avoid_conditions": []
+  },
+  {
+   "id": "sweet_potato",
+   "name": "Sweet potato",
+   "diet": "vegan",
+   "allergens": [],
+   "nutrients": [
+    "vitamin_a",
+    "potassium",
+    "vitamin_c"
+   ],
+   "avoid_conditions": [
+    "kidney"
+   ]
+  },
+  {
+   "id": "mango_papaya",
+   "name": "Mango or papaya",
+   "diet": "vegan",
+   "allergens": [],
+   "nutrients": [
+    "vitamin_a",
+    "vitamin_c"
+   ],
+   "avoid_conditions": []
+  },
+  {
+   "id": "banana",
+   "name": "Banana",
+   "diet": "vegan",
+   "allergens": [],
+   "nutrients": [
+    "potassium",
+    "vitamin_b6",
+    "magnesium"
+   ],
+   "avoid_conditions": [
+    "kidney"
+   ]
+  },
+  {
+   "id": "potato",
+   "name": "Potato",
+   "diet": "vegan",
+   "allergens": [],
+   "nutrients": [
+    "potassium",
+    "vitamin_c",
+    "vitamin_b6"
+   ],
+   "avoid_conditions": [
+    "kidney"
+   ]
+  },
+  {
+   "id": "oats",
+   "name": "Oats",
+   "diet": "vegan",
+   "allergens": [
+    "gluten"
+   ],
+   "nutrients": [
+    "fibre",
+    "magnesium",
+    "iron",
+    "vitamin_b1",
+    "protein",
+    "zinc",
+    "inositol"
+   ],
+   "avoid_conditions": []
+  },
+  {
+   "id": "whole_wheat",
+   "name": "Whole-wheat roti",
+   "diet": "vegan",
+   "allergens": [
+    "gluten"
+   ],
+   "nutrients": [
+    "fibre",
+    "vitamin_b1",
+    "magnesium",
+    "iron",
+    "vitamin_b3",
+    "zinc"
+   ],
+   "avoid_conditions": []
+  },
+  {
+   "id": "mushrooms",
+   "name": "Mushrooms (sun-exposed are best for vitamin D)",
+   "diet": "vegan",
+   "allergens": [],
+   "nutrients": [
+    "vitamin_d",
+    "vitamin_b2",
+    "vitamin_b3",
+    "vitamin_b5",
+    "selenium"
+   ],
+   "avoid_conditions": []
+  },
+  {
+   "id": "fortified",
+   "name": "Fortified cereal or plant milk (check the label)",
+   "diet": "vegan",
+   "allergens": [],
+   "nutrients": [
+    "vitamin_b12",
+    "vitamin_d",
+    "calcium",
+    "iron",
+    "folate"
+   ],
+   "avoid_conditions": []
+  },
+  {
+   "id": "broccoli",
+   "name": "Broccoli or cabbage",
+   "diet": "vegan",
+   "allergens": [],
+   "nutrients": [
+    "vitamin_k",
+    "vitamin_c",
+    "folate",
+    "choline"
+   ],
+   "avoid_conditions": []
+  },
+  {
+   "id": "onion_garlic",
+   "name": "Onion and garlic",
+   "diet": "vegan",
+   "allergens": [],
+   "nutrients": [
+    "fibre"
+   ],
+   "avoid_conditions": []
+  },
+  {
+   "id": "iodised_salt",
+   "name": "Iodised salt (in normal amounts)",
+   "diet": "vegan",
+   "allergens": [],
+   "nutrients": [
+    "iodine"
+   ],
+   "avoid_conditions": [
+    "blood_pressure",
+    "heart",
+    "kidney"
+   ]
+  }
+ ]
+}

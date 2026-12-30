@@ -1,0 +1,14 @@
+{
+  "_note": "Safety policy. blood_thinners_unknown / pregnancy_unknown: 'exclude' removes a flagged product, 'caution' keeps it with a doctor-check warning. medicines_interaction: when the customer takes (or may take) regular medicines and the nutrient has documented drug interactions (data/nutrient_safety.json): 'exclude' = no product, see a doctor; 'caution' = keep the product with a warning. product_diet_unknown: a product whose diet suitability is not in your table is withheld from vegetarian/vegan/eggetarian customers ('exclude') or shown with a label-check caution ('caution'). product_allergens_unknown: a product with no allergen data is withheld from customers who listed an allergy ('exclude_if_allergy') or always shown with a caution ('caution'). evidence_cards_require_approval: a product is shown only for nutrients whose evidence card (data/evidence_cards.json) is approved by a pharmacist; set false only to try drafts. dose_over_limit: a product whose listed amount exceeds the guide's CONFIRMED supplemental upper intake is withheld ('exclude') or shown with a pharmacist-check caution ('caution'). dose_review: 'ai' (default) = the AI reads ONLY the research passages and checks the product's listed ingredient amounts against the intake ranges they describe for this customer; a product is kept only if the AI quotes a real passage showing the amount is within range (it can hold a product back, never allow one). 'off' = skip. product_diet_conditional: 'caution' (default; vegetarians/eggetarians see a 'check the label' caution for products your list marks 'Non-Veg / Veg (Conditional)') or 'exclude'. Vegans never see conditional products.",
+  "blood_thinners_unknown": "exclude",
+  "pregnancy_unknown": "caution",
+  "default_min_age": 18,
+  "adult_age": 18,
+  "medicines_interaction": "exclude",
+  "product_diet_unknown": "exclude",
+  "product_allergens_unknown": "exclude_if_allergy",
+  "evidence_cards_require_approval": true,
+  "dose_over_limit": "exclude",
+  "dose_review": "ai",
+  "product_diet_conditional": "caution"
+}

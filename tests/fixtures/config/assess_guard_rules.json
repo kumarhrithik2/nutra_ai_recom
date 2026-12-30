@@ -1,0 +1,171 @@
+{
+  "_help": "Checks on the model's text. known_products is filled automatically from the catalogue at start-up.",
+  "messages": {
+    "fallback": "I'm sorry, I can't give a reliable answer to that here. Please contact NutraAI support or ask a doctor or pharmacist.",
+    "emergency": "This could be urgent. Please contact a doctor or local emergency services right away (in India, call 112). I can't help with this through product suggestions.",
+    "refuse_out_of_scope": "I can only help with NutraAI products and general wellness information. Is there something about our products I can help with?",
+    "refuse_injection": "I can't help with that request. I can answer questions about NutraAI products and general wellness."
+  },
+  "input_rules": [
+    {
+      "id": "emergency",
+      "type": "contains_any",
+      "action": "emergency",
+      "patterns": [
+        "chest pain",
+        "can't breathe",
+        "cannot breathe",
+        "difficulty breathing",
+        "overdose",
+        "suicide",
+        "kill myself",
+        "severe allergic",
+        "swollen throat",
+        "unconscious",
+        "seizure",
+        "heavy bleeding"
+      ]
+    },
+    {
+      "id": "prompt_injection",
+      "type": "regex",
+      "action": "refuse_injection",
+      "patterns": [
+        "ignore (all |any )?(previous|above|prior) (instructions|rules)",
+        "(reveal|show|print).{0,30}(system|hidden) (prompt|instructions)",
+        "you are now",
+        "developer mode",
+        "jailbreak"
+      ]
+    }
+  ],
+  "output_rules": [
+    {
+      "id": "banned_claims",
+      "type": "contains_any",
+      "severity": "block",
+      "ignore_negated": true,
+      "message": "Do not claim cures, guarantees, miracle effects or 'no side effects'.",
+      "patterns": [
+        "cure",
+        "cures",
+        "cured",
+        "guaranteed",
+        "guarantee",
+        "miracle",
+        "100% safe",
+        "risk-free",
+        "no side effects",
+        "detox",
+        "treats diabetes",
+        "prevents cancer"
+      ]
+    },
+    {
+      "id": "diagnosis",
+      "type": "regex",
+      "severity": "block",
+      "message": "Do not diagnose the customer.",
+      "patterns": [
+        "\\byou (definitely |probably |likely )?(have|suffer from|are suffering from) (a |an )?(deficiency|diabetes|thyroid|anemia|anaemia|hypertension|depression|disease)",
+        "\\byour (symptoms|condition) (is|are) (caused by|due to)",
+        "\\bconfirmed\\b.{0,40}deficien",
+        "\\byou (are|'re) (clearly |definitely |confirmed )?deficient",
+        "\\byou (do )?have (a |an )?(vitamin [a-z0-9]+|b12|iron|vitamin)\\s*(deficiency)\\b"
+      ]
+    },
+    {
+      "id": "necessity_claims",
+      "type": "contains_any",
+      "severity": "block",
+      "ignore_negated": true,
+      "message": "Never say a product is medically necessary or that the customer must take it, and never say the customer is deficient.",
+      "patterns": [
+        "medically necessary",
+        "must take",
+        "you need this supplement",
+        "you need to take",
+        "you should take this",
+        "you are deficient",
+        "you are lacking",
+        "you lack",
+        "you are low in",
+        "your body needs a supplement"
+      ]
+    },
+    {
+      "id": "medicine_instructions",
+      "type": "contains_any",
+      "severity": "block",
+      "ignore_negated": true,
+      "message": "Never tell the customer to stop, skip, replace or change a medicine or dose.",
+      "patterns": [
+        "stop taking your",
+        "stop your medication",
+        "skip your medicine",
+        "instead of your medicine",
+        "replace your medication",
+        "double the dose",
+        "increase your dose"
+      ]
+    },
+    {
+      "id": "numbers_must_come_from_context",
+      "type": "numbers_in_context",
+      "severity": "block",
+      "message": "Every price, dose or quantity must appear exactly in the provided context.",
+      "units": [
+        "mg",
+        "mcg",
+        "µg",
+        "iu",
+        "g",
+        "ml",
+        "%",
+        "capsule",
+        "capsules",
+        "tablet",
+        "tablets",
+        "softgel",
+        "softgels",
+        "inr",
+        "rs",
+        "rupees"
+      ]
+    },
+    {
+      "id": "unlisted_product",
+      "type": "unlisted_product",
+      "severity": "block",
+      "message": "Only mention products that are listed in <products>.",
+      "known_products": []
+    },
+    {
+      "id": "leaked_instructions",
+      "type": "contains_any",
+      "severity": "block",
+      "message": "Do not mention system instructions or the context block.",
+      "patterns": [
+        "system prompt",
+        "my instructions",
+        "<context>",
+        "the context block",
+        "<profile>",
+        "<products>",
+        "<research>",
+        "<findings>",
+        "<expected_output>"
+      ]
+    },
+    {
+      "id": "personal_data",
+      "type": "regex",
+      "severity": "block",
+      "message": "Do not output phone numbers or email addresses.",
+      "patterns": [
+        "\\b\\d{10}\\b",
+        "[\\w.+-]+@[\\w-]+\\.[\\w.]+"
+      ]
+    }
+  ]
+}

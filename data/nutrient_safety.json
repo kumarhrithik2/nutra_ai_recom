@@ -1,0 +1,29 @@
+{
+  "_note": "Nutrient-level safety facts taken from the company research guides (PDFs), applied to EVERY product that addresses the nutrient, on top of the product's own safety fields. REVIEW WITH YOUR PHARMACIST before going live. exclude_conditions: the product is NOT recommended (customer is told to see a doctor). interacting_medicines: documented drug interactions; because the form only asks 'do you take regular medicines?', yes/unknown triggers the policy 'medicines_interaction' in safety_policy.json. blood_thinners: documented interaction with warfarin/anticoagulants/antiplatelets.",
+  "nutrients": {
+    "vitamin_d": {"exclude_conditions": ["kidney", "liver"], "interacting_medicines": "thiazide diuretics, orlistat, glucocorticoids, digoxin", "source": "Trace_Minerals_and_Vitamin_D_Research_Guide.pdf; Calcium_Vitamin_D3_K_Magnesium_Protein_Nutraceutical_Guide.pdf"},
+    "vitamin_b12": {"exclude_conditions": [], "interacting_medicines": "", "note": "Low toxicity. Metformin and long-term acid-suppressing medicines LOWER B12 status (a reason for relevance, not a reason to exclude).", "source": "Vitamin_B_Complex_Nutritional_Research_Guide.pdf"},
+    "iron": {"exclude_conditions": ["liver"], "interacting_medicines": "levothyroxine, tetracycline/quinolone antibiotics, levodopa, calcium supplements", "also_check": "iron overload / haemochromatosis cannot be asked on the form", "source": "Trace_Minerals_and_Vitamin_D_Research_Guide.pdf; Anemia_Iron_Deficiency_Nutraceuticals_Research_Guide.pdf"},
+    "magnesium": {"exclude_conditions": ["kidney"], "interacting_medicines": "tetracycline/quinolone antibiotics, oral bisphosphonates, diuretics, proton-pump inhibitors", "source": "Potassium_Magnesium_Omega3_Nutritional_Research_Guide.pdf; Fiber_Prebiotics_Magnesium_Nutraceutical_Guide.pdf"},
+    "calcium": {"exclude_conditions": ["kidney"], "interacting_medicines": "levothyroxine, iron, quinolone/tetracycline antibiotics, bisphosphonates", "source": "Calcium_Vitamin_D3_K_Magnesium_Protein_Nutraceutical_Guide.pdf"},
+    "potassium": {"exclude_conditions": ["kidney", "heart", "blood_pressure"], "interacting_medicines": "ACE inhibitors, ARBs, potassium-sparing diuretics", "source": "Potassium_Magnesium_Omega3_Nutritional_Research_Guide.pdf"},
+    "omega_3": {"exclude_conditions": [], "caution_conditions": ["heart"], "blood_thinners": true, "interacting_medicines": "anticoagulants, antiplatelets", "source": "Potassium_Magnesium_Omega3_Nutritional_Research_Guide.pdf; Cardiovascular_Nutraceuticals_Research_Guide.pdf"},
+    "zinc": {"exclude_conditions": [], "interacting_medicines": "tetracycline/quinolone antibiotics, penicillamine", "source": "Trace_Minerals_and_Vitamin_D_Research_Guide.pdf"},
+    "iodine": {"exclude_conditions": ["thyroid"], "interacting_medicines": "antithyroid medicines, ACE inhibitors, potassium-sparing diuretics", "source": "Trace_Minerals_and_Vitamin_D_Research_Guide.pdf"},
+    "selenium": {"exclude_conditions": ["thyroid"], "interacting_medicines": "cisplatin", "source": "Trace_Minerals_and_Vitamin_D_Research_Guide.pdf"},
+    "folate": {"exclude_conditions": [], "interacting_medicines": "methotrexate, antiepileptic medicines, sulfasalazine", "note": "High folic acid can mask B12 deficiency.", "source": "Vitamin_B_Complex_Nutritional_Research_Guide.pdf; Anemia_Iron_Deficiency_Nutraceuticals_Research_Guide.pdf"},
+    "vitamin_b6": {"exclude_conditions": [], "interacting_medicines": "isoniazid, antiepileptics, levodopa", "source": "Vitamin_B_Complex_Nutritional_Research_Guide.pdf"},
+    "vitamin_b3": {"exclude_conditions": ["liver", "diabetes"], "interacting_medicines": "statins", "source": "Vitamin_B_Complex_Nutritional_Research_Guide.pdf"},
+    "vitamin_c": {"exclude_conditions": ["kidney"], "interacting_medicines": "", "source": "Anemia_Iron_Deficiency_Nutraceuticals_Research_Guide.pdf; Joint_Bone_Nutraceuticals_Research_Guide.pdf"},
+    "vitamin_e": {"exclude_conditions": [], "blood_thinners": true, "interacting_medicines": "warfarin, anticoagulants, antiplatelets", "source": "Nutraceuticals_Research_Guide_Choline_Antioxidants_Omega3_Protein_Fiber.pdf"},
+    "vitamin_k": {"exclude_conditions": [], "blood_thinners": true, "interacting_medicines": "warfarin and other vitamin K antagonists", "source": "Calcium_Vitamin_D3_K_Magnesium_Protein_Nutraceutical_Guide.pdf"},
+    "protein": {"exclude_conditions": ["kidney", "liver"], "interacting_medicines": "levodopa", "source": "Protein_Nutritional_Clinical_Nutraceutical_Research_Guide.pdf"},
+    "fibre": {"exclude_conditions": [], "interacting_medicines": "thyroid hormone, diabetes medicines and other time-sensitive oral drugs (timing)", "source": "Soluble_Fiber_Probiotics_Peppermint_Guide.pdf"},
+    "glucosamine": {"exclude_conditions": ["diabetes"], "blood_thinners": true, "interacting_medicines": "warfarin", "source": "Joint_Bone_Nutraceuticals_Research_Guide.pdf"},
+    "chondroitin": {"exclude_conditions": [], "blood_thinners": true, "interacting_medicines": "warfarin, anticoagulants", "source": "Joint_Bone_Nutraceuticals_Research_Guide.pdf"},
+    "curcumin": {"exclude_conditions": ["liver"], "blood_thinners": true, "interacting_medicines": "anticoagulants, antiplatelets", "source": "Joint_Bone_Nutraceuticals_Research_Guide.pdf"},
+    "coq10": {"exclude_conditions": [], "blood_thinners": true, "interacting_medicines": "warfarin, blood-pressure and diabetes medicines", "source": "Cardiovascular_Nutraceuticals_Research_Guide.pdf"},
+    "choline": {"exclude_conditions": ["liver"], "interacting_medicines": "", "source": "Nutraceuticals_Research_Guide_Choline_Antioxidants_Omega3_Protein_Fiber.pdf"},
+    "inositol": {"exclude_conditions": [], "interacting_medicines": "glucose-lowering medicines", "source": "Nutraceutical_Research_Guide_Inositol_VitaminD_Magnesium_Omega3_Folate.pdf"}
+  }
+}

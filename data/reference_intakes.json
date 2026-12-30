@@ -1,0 +1,106 @@
+{
+ "_note": "DRAFT adult reference intakes (the lower of the usual male/female values, NIH ODS / ICMR style). A pharmacist should confirm. They are used ONLY to decide whether a product contains a meaningful amount (at least min_fraction of this) of a nutrient, so one product can be offered for several needs. They never decide safety. min_fraction 1.0 = the product must supply a full day's reference amount to count as covering the nutrient.",
+ "min_fraction": 1.0,
+ "intakes": {
+  "vitamin_a": {
+   "amount": 700,
+   "unit": "mcg"
+  },
+  "vitamin_c": {
+   "amount": 75,
+   "unit": "mg"
+  },
+  "vitamin_d": {
+   "amount": 15,
+   "unit": "mcg"
+  },
+  "vitamin_e": {
+   "amount": 15,
+   "unit": "mg"
+  },
+  "vitamin_k": {
+   "amount": 90,
+   "unit": "mcg"
+  },
+  "vitamin_b6": {
+   "amount": 1.3,
+   "unit": "mg"
+  },
+  "vitamin_b12": {
+   "amount": 2.4,
+   "unit": "mcg"
+  },
+  "folate": {
+   "amount": 400,
+   "unit": "mcg"
+  },
+  "choline": {
+   "amount": 425,
+   "unit": "mg"
+  },
+  "calcium": {
+   "amount": 1000,
+   "unit": "mg"
+  },
+  "iron": {
+   "amount": 8,
+   "unit": "mg"
+  },
+  "magnesium": {
+   "amount": 310,
+   "unit": "mg"
+  },
+  "zinc": {
+   "amount": 8,
+   "unit": "mg"
+  },
+  "selenium": {
+   "amount": 55,
+   "unit": "mcg"
+  },
+  "iodine": {
+   "amount": 150,
+   "unit": "mcg"
+  },
+  "potassium": {
+   "amount": 2600,
+   "unit": "mg"
+  },
+  "copper": {
+   "amount": 0.9,
+   "unit": "mg"
+  },
+  "manganese": {
+   "amount": 1.8,
+   "unit": "mg"
+  },
+  "omega_3": {
+   "amount": 250,
+   "unit": "mg"
+  },
+  "fibre": {
+   "amount": 25,
+   "unit": "g"
+  },
+  "vitamin_b1": {
+   "amount": 1.1,
+   "unit": "mg"
+  },
+  "vitamin_b2": {
+   "amount": 1.1,
+   "unit": "mg"
+  },
+  "vitamin_b3": {
+   "amount": 14,
+   "unit": "mg"
+  },
+  "vitamin_b5": {
+   "amount": 5,
+   "unit": "mg"
+  },
+  "vitamin_b7": {
+   "amount": 30,
+   "unit": "mcg"
+  }
+ }
+}

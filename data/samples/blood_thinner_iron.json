@@ -1,0 +1,4 @@
+{"age": 34, "gender": "female", "work_type": "Field", "sleep_hours": 7, "exercise_days": 4, "stress_level": 2,
+ "sun_exposure": "Medium", "diet": "Non-Vegetarian", "health_goal": "Support my heart health and general energy",
+ "health_history": ["Thyroid"], "regular_medicines": "Yes", "blood_thinners": "Yes", "allergies": ["Fish"],
+ "past_deficiencies": ["Iron", "Vitamin D"]}

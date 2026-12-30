@@ -1,0 +1,9 @@
+langchain-core>=1.0
+langchain-google-genai>=4.0
+langchain-text-splitters>=1.0
+langchain-community>=0.4      # only for PyPDFLoader
+pydantic>=2.7
+pydantic-settings>=2.3
+pypdf>=4.0
+numpy>=1.26
+pyyaml>=6.0

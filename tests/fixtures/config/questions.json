@@ -1,0 +1,204 @@
+{
+  "_note": "Questions the AI may ask for when information is missing. Add or remove entries freely; 'field' must be a field of the form (assessment.py). The AI can only request questions from this list; its own suggestions go to data/suggested_questions.jsonl for you to review.",
+  "questions": [
+    {
+      "id": "dairy_intake",
+      "field": "dairy_intake",
+      "text": "How often do you have milk, curd or paneer?",
+      "options": [
+        "daily",
+        "few_times_week",
+        "rarely",
+        "never"
+      ],
+      "why": "Main food source of calcium and B12 for many people."
+    },
+    {
+      "id": "egg_intake",
+      "field": "egg_intake",
+      "text": "How often do you eat eggs?",
+      "options": [
+        "daily",
+        "few_times_week",
+        "rarely",
+        "never"
+      ],
+      "why": "Source of protein, B12, choline and vitamin D."
+    },
+    {
+      "id": "fish_meat_intake",
+      "field": "fish_meat_intake",
+      "text": "How often do you eat fish, chicken or meat?",
+      "options": [
+        "daily",
+        "few_times_week",
+        "rarely",
+        "never"
+      ],
+      "why": "Source of iron, zinc, B12 and omega-3."
+    },
+    {
+      "id": "greens_pulses_intake",
+      "field": "greens_pulses_intake",
+      "text": "How often do you eat dals, beans or green leafy vegetables?",
+      "options": [
+        "daily",
+        "few_times_week",
+        "rarely",
+        "never"
+      ],
+      "why": "Source of iron, folate, magnesium and protein."
+    },
+    {
+      "id": "fruit_veg_intake",
+      "field": "fruit_veg_intake",
+      "text": "How often do you eat fruit and vegetables?",
+      "options": [
+        "daily",
+        "few_times_week",
+        "rarely",
+        "never"
+      ],
+      "why": "Source of vitamin C, vitamin A, potassium and fibre."
+    },
+    {
+      "id": "tea_coffee_with_meals",
+      "field": "tea_coffee_with_meals",
+      "text": "Do you usually drink tea or coffee with meals?",
+      "options": [
+        "yes",
+        "no"
+      ],
+      "why": "Tea and coffee reduce iron absorption."
+    },
+    {
+      "id": "alcohol",
+      "field": "alcohol",
+      "text": "How much alcohol do you drink?",
+      "options": [
+        "none",
+        "occasional",
+        "regular"
+      ],
+      "why": "Regular alcohol affects B vitamins, folate and magnesium."
+    },
+    {
+      "id": "tobacco",
+      "field": "tobacco",
+      "text": "Do you smoke or use tobacco?",
+      "options": [
+        "yes",
+        "no"
+      ],
+      "why": "Smoking increases the body's need for vitamin C."
+    },
+    {
+      "id": "heavy_periods",
+      "field": "heavy_periods",
+      "text": "Do you have heavy periods?",
+      "options": [
+        "yes",
+        "no"
+      ],
+      "why": "Blood loss is a common cause of low iron."
+    },
+    {
+      "id": "medicine_types",
+      "field": "medicine_types",
+      "text": "Which kinds of regular medicine do you take?",
+      "options": [
+        "metformin",
+        "acid_reducers",
+        "diuretics",
+        "thyroid_medicine",
+        "anticonvulsants",
+        "statins",
+        "blood_pressure_medicine",
+        "other",
+        "none"
+      ],
+      "multi": true,
+      "why": "Some medicines lower B12, magnesium or other nutrients, and some supplements interact with them."
+    },
+    {
+      "id": "digestive_issues",
+      "field": "digestive_issues",
+      "text": "Do you have any digestive condition?",
+      "options": [
+        "lactose_intolerance",
+        "coeliac",
+        "chronic_diarrhoea",
+        "stomach_surgery",
+        "none"
+      ],
+      "multi": true,
+      "why": "These reduce absorption of several nutrients."
+    },
+    {
+      "id": "symptoms",
+      "field": "symptoms",
+      "text": "Which of these do you often notice?",
+      "options": [
+        "tiredness",
+        "hair_loss",
+        "brittle_nails",
+        "tingling_numbness",
+        "muscle_cramps",
+        "mouth_ulcers",
+        "easy_bruising",
+        "frequent_infections",
+        "bone_joint_pain",
+        "pale_skin",
+        "none"
+      ],
+      "multi": true,
+      "why": "Symptoms are weak clues only; they never confirm a deficiency."
+    },
+    {
+      "id": "current_supplements",
+      "field": "current_supplements",
+      "text": "Which supplements do you already take (names)?",
+      "options": [],
+      "text_answer": true,
+      "why": "Avoids doubling up and checks overlaps."
+    },
+    {
+      "id": "sun_exposure",
+      "field": "sun_exposure",
+      "text": "How much sun do you get?",
+      "options": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "why": "Sunlight is the main source of vitamin D."
+    },
+    {
+      "id": "height_cm",
+      "field": "height_cm",
+      "text": "Your height in cm",
+      "options": [],
+      "number": true,
+      "why": "Used with weight for general nutritional context."
+    },
+    {
+      "id": "weight_kg",
+      "field": "weight_kg",
+      "text": "Your weight in kg",
+      "options": [],
+      "number": true,
+      "why": "Used with height for general nutritional context."
+    },
+    {
+      "id": "pregnant_or_breastfeeding",
+      "field": "pregnant_or_breastfeeding",
+      "text": "Are you pregnant or breastfeeding?",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "why": "Needs change and some supplements are unsuitable."
+    }
+  ]
+}

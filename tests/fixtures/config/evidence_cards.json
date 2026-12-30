@@ -1,0 +1,165 @@
+{
+ "_note": "Frozen test cards.",
+ "cards": {
+  "vitamin_b12": {
+   "label": "Vitamin B12",
+   "kind": "essential",
+   "approved": true,
+   "supplement_without_lab": "supported",
+   "risk_factors": [
+    {
+     "text": "Vegan or vegetarian diet without fortified foods",
+     "ref": "test.pdf, p.1",
+     "match": [
+      {
+       "field": "diet",
+       "in": [
+        "vegan",
+        "vegetarian"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Long-term metformin use",
+     "ref": "test.pdf, p.1",
+     "match": [
+      {
+       "field": "medicine_types",
+       "in": [
+        "metformin"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Older age",
+     "ref": "test.pdf, p.1",
+     "match": [
+      {
+       "field": "age",
+       "gte": 60
+      }
+     ]
+    }
+   ]
+  },
+  "vitamin_d": {
+   "label": "Vitamin D",
+   "kind": "essential",
+   "approved": true,
+   "supplement_without_lab": "supported",
+   "risk_factors": [
+    {
+     "text": "Limited sun exposure",
+     "ref": "test.pdf, p.2",
+     "match": [
+      {
+       "field": "sun_exposure",
+       "in": [
+        "low"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Older age",
+     "ref": "test.pdf, p.2",
+     "match": [
+      {
+       "field": "age",
+       "gte": 60
+      }
+     ]
+    }
+   ]
+  },
+  "iron": {
+   "label": "Iron",
+   "kind": "essential",
+   "approved": true,
+   "supplement_without_lab": "supported",
+   "risk_factors": [
+    {
+     "text": "Heavy menstrual bleeding",
+     "ref": "test.pdf, p.3",
+     "match": [
+      {
+       "field": "heavy_periods",
+       "in": [
+        "yes"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Low-iron or meat-free diets",
+     "ref": "test.pdf, p.3",
+     "match": [
+      {
+       "field": "diet",
+       "in": [
+        "vegan",
+        "vegetarian"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "magnesium": {
+   "label": "Magnesium",
+   "kind": "essential",
+   "approved": true,
+   "supplement_without_lab": "not_supported",
+   "risk_factors": [
+    {
+     "text": "Alcohol dependence",
+     "ref": "test.pdf, p.4",
+     "match": [
+      {
+       "field": "alcohol",
+       "in": [
+        "regular"
+       ]
+      }
+     ]
+    }
+   ],
+   "upper_limit": {
+    "amount": 350,
+    "unit": "mg",
+    "applies_to": "supplements",
+    "confirmed": true
+   }
+  },
+  "zinc": {
+   "label": "Zinc",
+   "kind": "essential",
+   "approved": false,
+   "supplement_without_lab": "supported",
+   "risk_factors": [
+    {
+     "text": "Vegetarian diet",
+     "ref": "test.pdf",
+     "match": [
+      {
+       "field": "diet",
+       "in": [
+        "vegan",
+        "vegetarian"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "coq10": {
+   "label": "Coenzyme Q10",
+   "kind": "nutraceutical",
+   "approved": true,
+   "supplement_without_lab": "not_supported",
+   "risk_factors": []
+  }
+ }
+}

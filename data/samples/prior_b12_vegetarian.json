@@ -1,0 +1,4 @@
+{"age": 41, "gender": "male", "height_cm": 172, "weight_kg": 70, "work_type": "Desk", "sleep_hours": 7, "exercise_days": 3,
+ "stress_level": 3, "sun_exposure": "High", "diet": "Vegetarian", "health_goal": "Keep my energy up and support bones",
+ "health_history": ["None"], "regular_medicines": "No", "allergies": ["None"],
+ "past_deficiencies": ["Vitamin B12", "Vitamin D"]}

@@ -1,0 +1,329 @@
+{
+ "_note": "Controlled vocabulary. Nutrients listed under 'addresses' are the ones the app knows by name (products and PDF passages are tagged with them). The AI may also name other nutrients; those are shown as general knowledge. Product tags are checked against this file so a typo can never silently weaken a safety check. 'product_only' tags can be put on products (they are stored and searchable) but are never offered by the AI as a possible deficiency: they are not nutrients people are 'low in' (melatonin, berberine, ...).",
+ "addresses": {
+  "vitamin_d": "Vitamin D",
+  "vitamin_b12": "Vitamin B12",
+  "iron": "Iron",
+  "magnesium": "Magnesium",
+  "omega_3": "Omega-3",
+  "zinc": "Zinc",
+  "vitamin_c": "Vitamin C",
+  "protein": "Protein",
+  "stress_support": "Stress support",
+  "general_nutrition": "General nutrition",
+  "vitamin_b1": "Vitamin B1 (thiamine)",
+  "vitamin_b2": "Vitamin B2 (riboflavin)",
+  "vitamin_b3": "Vitamin B3 (niacin)",
+  "vitamin_b5": "Vitamin B5 (pantothenic acid)",
+  "vitamin_b6": "Vitamin B6",
+  "vitamin_b7": "Vitamin B7 (biotin)",
+  "folate": "Folate (Vitamin B9)",
+  "iodine": "Iodine",
+  "selenium": "Selenium",
+  "calcium": "Calcium",
+  "potassium": "Potassium",
+  "vitamin_e": "Vitamin E",
+  "vitamin_k": "Vitamin K",
+  "choline": "Choline",
+  "inositol": "Inositol",
+  "fibre": "Soluble fibre",
+  "probiotics": "Probiotics",
+  "peppermint": "Peppermint",
+  "coq10": "Coenzyme Q10",
+  "plant_sterols": "Plant sterols",
+  "glucosamine": "Glucosamine",
+  "chondroitin": "Chondroitin",
+  "collagen": "Collagen peptides",
+  "curcumin": "Curcumin",
+  "antioxidants": "Antioxidants",
+  "vitamin_a": "Vitamin A",
+  "copper": "Copper",
+  "manganese": "Manganese",
+  "vitamin_b_complex": "Vitamin B complex"
+ },
+ "allergens": {
+  "nuts": "nuts",
+  "soy": "soy",
+  "dairy": "dairy",
+  "gluten": "gluten",
+  "fish": "fish",
+  "shellfish": "shellfish"
+ },
+ "diets": {
+  "vegetarian": "vegetarian",
+  "vegan": "vegan",
+  "eggetarian": "eggetarian",
+  "non_vegetarian": "non-vegetarian"
+ },
+ "conditions": {
+  "diabetes": "diabetes",
+  "thyroid": "thyroid condition",
+  "blood_pressure": "blood pressure condition",
+  "heart": "heart condition",
+  "kidney": "kidney condition",
+  "liver": "liver condition",
+  "pcos": "PCOS",
+  "pregnancy_breastfeeding": "pregnancy or breastfeeding"
+ },
+ "interactions": {
+  "blood_thinners": "blood thinners"
+ },
+ "nutrient_aliases": {
+  "vitamin_b1": [
+   "vitamin b1",
+   "thiamin",
+   "thiamine",
+   "b1"
+  ],
+  "vitamin_b2": [
+   "vitamin b2",
+   "riboflavin",
+   "b2"
+  ],
+  "vitamin_b3": [
+   "vitamin b3",
+   "niacin",
+   "b3"
+  ],
+  "vitamin_b5": [
+   "vitamin b5",
+   "pantothenic acid",
+   "b5"
+  ],
+  "vitamin_b6": [
+   "vitamin b6",
+   "pyridoxine",
+   "b6"
+  ],
+  "vitamin_b7": [
+   "vitamin b7",
+   "biotin",
+   "b7"
+  ],
+  "folate": [
+   "folate",
+   "folic acid",
+   "vitamin b9",
+   "b9",
+   "5-mthf"
+  ],
+  "vitamin_b12": [
+   "vitamin b12",
+   "b12",
+   "cobalamin",
+   "cyanocobalamin",
+   "methylcobalamin"
+  ],
+  "iron": [
+   "iron",
+   "ferritin"
+  ],
+  "iodine": [
+   "iodine"
+  ],
+  "selenium": [
+   "selenium"
+  ],
+  "zinc": [
+   "zinc"
+  ],
+  "vitamin_d": [
+   "vitamin d",
+   "vitamin d3",
+   "cholecalciferol",
+   "calciferol"
+  ],
+  "calcium": [
+   "calcium"
+  ],
+  "magnesium": [
+   "magnesium"
+  ],
+  "potassium": [
+   "potassium"
+  ],
+  "vitamin_c": [
+   "vitamin c",
+   "ascorbic acid"
+  ],
+  "vitamin_e": [
+   "vitamin e",
+   "tocopherol"
+  ],
+  "vitamin_k": [
+   "vitamin k",
+   "phylloquinone",
+   "menaquinone"
+  ],
+  "omega_3": [
+   "omega-3",
+   "omega 3",
+   "dha",
+   "epa",
+   "docosahexaenoic",
+   "eicosapentaenoic",
+   "fish oil"
+  ],
+  "protein": [
+   "protein",
+   "whey",
+   "casein"
+  ],
+  "choline": [
+   "choline"
+  ],
+  "inositol": [
+   "inositol"
+  ],
+  "fibre": [
+   "soluble fibre",
+   "soluble fiber",
+   "dietary fibre",
+   "dietary fiber",
+   "fibre",
+   "fiber",
+   "psyllium",
+   "isabgol",
+   "ispaghula",
+   "beta-glucan",
+   "β-glucan",
+   "prebiotic",
+   "prebiotics",
+   "inulin"
+  ],
+  "probiotics": [
+   "probiotic",
+   "probiotics"
+  ],
+  "peppermint": [
+   "peppermint"
+  ],
+  "coq10": [
+   "coenzyme q10",
+   "coq10"
+  ],
+  "plant_sterols": [
+   "plant sterol",
+   "plant sterols",
+   "phytosterol",
+   "sitosterol"
+  ],
+  "glucosamine": [
+   "glucosamine"
+  ],
+  "chondroitin": [
+   "chondroitin"
+  ],
+  "collagen": [
+   "collagen"
+  ],
+  "curcumin": [
+   "curcumin",
+   "turmeric"
+  ],
+  "antioxidants": [
+   "antioxidant",
+   "antioxidants"
+  ],
+  "vitamin_a": [
+   "vitamin a",
+   "retinol"
+  ],
+  "copper": [
+   "copper"
+  ],
+  "manganese": [
+   "manganese"
+  ],
+  "vitamin_b_complex": [
+   "vitamin b complex",
+   "vitamin b-complex",
+   "b-complex",
+   "b complex"
+  ]
+ },
+ "product_only": {
+  "melatonin": {
+   "label": "Melatonin",
+   "aliases": [
+    "melatonin"
+   ]
+  },
+  "chromium": {
+   "label": "Chromium",
+   "aliases": [
+    "chromium",
+    "chromium picolinate"
+   ]
+  },
+  "alpha_lipoic_acid": {
+   "label": "Alpha-lipoic acid",
+   "aliases": [
+    "alpha lipoic acid",
+    "alpha-lipoic acid",
+    "ala"
+   ]
+  },
+  "berberine": {
+   "label": "Berberine / cinnamon",
+   "aliases": [
+    "berberine",
+    "cinnamon",
+    "cinnamon or berberine"
+   ]
+  },
+  "green_tea": {
+   "label": "Green tea extract",
+   "aliases": [
+    "green tea extract",
+    "green tea"
+   ]
+  },
+  "l_carnitine": {
+   "label": "L-carnitine",
+   "aliases": [
+    "l-carnitine",
+    "l carnitine",
+    "carnitine"
+   ]
+  },
+  "amino_acids": {
+   "label": "Essential amino acids",
+   "aliases": [
+    "essential amino acids",
+    "bcaa",
+    "eaa",
+    "amino acids"
+   ]
+  },
+  "electrolytes": {
+   "label": "Electrolytes",
+   "aliases": [
+    "electrolytes",
+    "electrolyte"
+   ]
+  },
+  "carbohydrates": {
+   "label": "Carbohydrates",
+   "aliases": [
+    "carbohydrates",
+    "carbohydrate"
+   ]
+  },
+  "beetroot_nitrate": {
+   "label": "Beetroot / nitrate",
+   "aliases": [
+    "beetroot",
+    "beetroot nitrate",
+    "beetroot/nitrate"
+   ]
+  },
+  "flaxseed": {
+   "label": "Flaxseed oil",
+   "aliases": [
+    "flaxseed",
+    "flaxseed oil"
+   ]
+  }
+ }
+}
